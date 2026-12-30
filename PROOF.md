@@ -239,7 +239,7 @@ because it induces this uniformity. ∎
 
 ## 8. Remarks (not in the Lean file)
 
-* *Free Abelian groups (a sketch).* The proof of Theorem 1 should work for A(X) with the following
+* *Free Abelian groups (a sketch; the complete proof is now in the folder [abelian](abelian/PROOF.md)).* The proof of Theorem 1 should work for A(X) with the following
   changes: lists are finite multisets of letters, a matching is any pairing of letters with opposite signs
   (no condition on crossing), a deletion removes a set of letters that is matched, and "adjacent" is
   replaced by "any two" in the definition of a and in (4.1); Lemma 2 and Lemma 3 become easier. Then for a

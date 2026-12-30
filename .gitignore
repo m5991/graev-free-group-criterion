@@ -1,3 +1,6 @@
 .lake/
 check/export.ndjson
 check/nanoda_statements.txt
+abelian/.lake/
+abelian/check/export.ndjson
+abelian/check/nanoda_statements.txt

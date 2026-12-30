@@ -1,0 +1,11 @@
+A criterion for the free Abelian group with the Graev metric to be zero-dimensional
+
+The Lean file contains, before the heading "The free Abelian group with the Graev norm", the file
+GraevFreeGroupCriterion.lean of https://github.com/m5991/graev-free-group-criterion, Apache License,
+Version 2.0, which takes parts from
+https://github.com/m5991/graev-metric-not-zero-dimensional,
+https://github.com/m5991/complete-space-in-zero-dimensional-group and
+https://github.com/m5991/closed-set-selection-positive-dimension, Apache License, Version 2.0.
+The part with the heading "The free Abelian group with the Graev norm" (the declarations from
+total to graevNorm) is taken from https://github.com/m5991/graev-metric-not-zero-dimensional.
+The proofs for multisets after it follow the proofs for lists of graev-free-group-criterion.

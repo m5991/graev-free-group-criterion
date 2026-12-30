@@ -1,0 +1,19 @@
+Output of our run on 30 December 2026 (Lean 4.36.0, Mathlib v4.36.0). Warnings of the style checker ("linter") are left out.
+
+$ ./check/run.sh --no-cache-get
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built GraevGroupCriterion (41s)
+warning: GraevGroupCriterion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: GraevGroupCriterion.lean:4625:0: 'GraevZeroDim.zeroDimensional_graev_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraevGroupCriterion.lean:4626:0: 'GraevZeroDim.zeroDimensional_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraevGroupCriterion.lean:4627:0: 'GraevZeroDim.zeroDimensional_free_iff_graev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraevGroupCriterion.lean:4628:0: 'GraevZeroDim.exists_metric_zeroDimensional_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraevGroupCriterion.lean:4629:0: 'GraevZeroDim.exists_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran GraevGroupCriterion:irArts
+warning: GraevGroupCriterion.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 20736 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt

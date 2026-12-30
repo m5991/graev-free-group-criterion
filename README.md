@@ -18,6 +18,11 @@ groups are zero-dimensional (Problems 1 and 4).
 * **Theorem 3.** There is a complete metric space X that is not strongly zero-dimensional, such that F(X)
   with the Graev metric is zero-dimensional.
 
+**Added later on 30 December 2026:** the same criterion for the free *Abelian* group, with a complete proof
+and a Lean file, is in the folder [abelian](abelian/README.md). So for a metric ρ ≤ 1 the free group with
+the Graev metric is zero-dimensional if and only if the free Abelian group is. Where the text below calls
+the Abelian case a sketch, that folder now replaces the sketch.
+
 **What this answers.** Problem 1 of the paper asks if the free (Abelian) group with the Graev metric is
 zero-dimensional whenever the uniformity of the metric has a countable base of clopen sets. The answer is
 no ([graev-metric-not-zero-dimensional](https://github.com/m5991/graev-metric-not-zero-dimensional)); that
