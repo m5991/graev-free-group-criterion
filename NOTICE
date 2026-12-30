@@ -1,0 +1,11 @@
+A criterion for the free group with the Graev metric to be zero-dimensional
+
+The parts of the Lean file with the headings "The free group with the Graev norm" and
+"Part 1: a complete example" (the namespaces SelectionDimension and ZeroDimensionalGroup, the
+definition StronglyZeroDimensional, and in the namespace GraevZeroDim the declarations from
+min_add_le to exists_rep) are taken from
+https://github.com/m5991/graev-metric-not-zero-dimensional,
+https://github.com/m5991/complete-space-in-zero-dimensional-group and
+https://github.com/m5991/closed-set-selection-positive-dimension, Apache License, Version 2.0.
+The proof of exists_metric_separated is adapted from
+https://github.com/m5991/complete-space-in-zero-dimensional-group, Apache License, Version 2.0.
